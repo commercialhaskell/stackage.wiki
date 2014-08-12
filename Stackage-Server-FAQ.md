@@ -19,7 +19,7 @@ Now you can set Stackage as your `remote-repo` and run `cabal update`.
 
 With hsenv you can simply edit the `.cabal/config` file and replace
 the `remote-repo` line with the line indicated on the page of the
-snapshot you want to use.
+snapshot you want to use. Once this is done, run `cabal update` and off you go!
 
 ## Cabal sandbox
 
