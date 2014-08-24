@@ -2,7 +2,7 @@
 
 If you already have installed some packages from Hackage or elsewhere and you want to start from a fresh package set, you can remove your `~/.ghc/<os>-<ghc-version>` directory.
 
-For example, in my directory `.ghci` I have:
+For example, in my directory `.ghc` I have:
 
     $ ls ~/.ghc/
     x86_64-linux-7.2.2  x86_64-linux-7.4.2 
