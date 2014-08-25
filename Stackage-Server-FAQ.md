@@ -34,7 +34,7 @@ your sandbox inside hsenv.
 
 # What's the difference between inclusive and exclusive snapshots?
 
-Imagine that Hackage has the follow packages and versions:
+Imagine that Hackage has the following packages and versions:
 
 * foo-1.0
 * foo-1.1
