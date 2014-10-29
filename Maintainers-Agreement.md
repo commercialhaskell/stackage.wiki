@@ -7,13 +7,14 @@ This Wiki page is meant to foster discussion of what such a social contract woul
 Getting your package included in Stackage is simple:
 
 * Create a fork on Github.
-* Add your packages to Stackage.Config.
-* Try to build; if this fails due to your packages, fix those failures.
-* Once everything builds correctly, commit and send a pull request to this repo.
+* Add your packages to Stackage.Config, following the format of other contributors.
+* Commit and send a pull request.
+
+Previously, we recommended trying to build the Stackage set yourself before sending a pull request. That's no longer necessary. Just send a pull request, and if there's a problem, the maintainer (currently: Michael Snoyman) will let you know.
 
 Unlike the Haskell Platform, Stackage does not place quality requirements on packages. In theory, any package that compiles will be accepted to the Stackage package set. However, the maintainer must agree to follow the social contract spelled out in this document.
 
-Note: while it's highly encouraged that the actual package maintainer is also the Stackage maintainer, this is not necessary.
+Note: while it's highly encouraged that the actual package maintainer is also the Stackage maintainer, this is not necessary. You do not even need the package maintainer's approval to submit to Stackage, though it's a good idea to drop him/her a note.
 
 ## Upper bounds
 
