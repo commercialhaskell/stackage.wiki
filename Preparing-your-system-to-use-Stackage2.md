@@ -12,7 +12,7 @@
   * [Snapshot types](#snapshot-types)
   * [Haskell Platform vs raw tools](#haskell-platform-vs-raw-tools)
 
-# Installing everything from scratch (GHC, Cabal, packages, Stackage)
+# Installing everything from scratch
 
 ### Ubuntu
 
