@@ -6,7 +6,7 @@ If you want to understand things in-depth, [please start reading at the overview
 * [Other Linux](#other-linux)
 * [Mac OS X](#mac-os-x)
 * [Windows](#windows)
-* [I already have my system up and running, what's the simplest that I can do?](#simplest-usage)
+* [I already have my system up and running, what's the simplest thing that I can do?](#simplest-usage)
 
 Note: much of the information below is inspired by [bitemyapp's guide](https://github.com/bitemyapp/learnhaskell#getting-started).
 
