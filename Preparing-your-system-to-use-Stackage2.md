@@ -6,9 +6,9 @@
   * [Mac OS X](#mac-os-x)
   * [Windows](#windows)
 * [Using on existing Haskell setup](#using-on-existing-haskell-setup) (GHC, Cabal already installed)
-  * [Using a Stackage snapshot]()
-  * [Using a cabal.config file (simplest usage)]()
-* Detailed topics
+  * [Using a Stackage snapshot](#using-a-stackage-snapshot)
+  * [Using a cabal.config file (simplest usage)](using-a-cabalconfig-file-simplest-usage)
+* [Detailed topics](#detailed-topics)
   * [Snapshot types](#snapshot-types)
   * [Haskell Platform vs raw tools](#haskell-platform-vs-raw-tools)
 
