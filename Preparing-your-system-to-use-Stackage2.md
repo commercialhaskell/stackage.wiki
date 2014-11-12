@@ -1,4 +1,4 @@
-Table of Contents
+### Table of Contents
 
 * Installing Haskell from scratch (GHC, Cabal, packages, Stackage)
   * [Ubuntu](#ubuntu)
