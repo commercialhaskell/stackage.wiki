@@ -55,6 +55,8 @@ We'll format this more nicely in the future, for now it's just a collection of b
 
 # Homebrew users
 
+NOTE: The comments below are no longer relevant, as constraints on core packages are now given by `installed` constraints. Below content is kept for posterity:
+
 Homebrew ships with a Cabal version newer than Stackage expects:
 
     $ ghc --version
