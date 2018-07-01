@@ -1,4 +1,4 @@
-| LTS | Release  | ghc  | Last | Final    |Weeks|
+| LTS |1st release| ghc  | Last | Final    |Weeks|
 |-----|----------|------|------|----------|-----|
 |[1](https://www.stackage.org/lts-1)|2015-01-11|7.8.4 | 1.15 |2015-03-29| 11  |
 |[2](https://www.stackage.org/lts-2)|2015-04-02| "    | 2.22 |2015-08-09| 18  |  
