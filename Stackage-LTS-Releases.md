@@ -16,7 +16,7 @@
 
 Interval = time between major releases (months)
 
-Months = duration of major LTS release
+Months = duration of a major LTS release
 
 
 ([Reference spreadsheet](https://docs.google.com/spreadsheets/d/1aAEt6y9wEZNn1Ks0tz3Q-ho_isiKP5qe1flEIn7MKNc))
