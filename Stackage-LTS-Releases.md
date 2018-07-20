@@ -11,5 +11,5 @@
 |[8](https://www.stackage.org/lts-8)|2017-02-12|8.0.2 | 8.24 |2017-07-27| 24  |
 |[9](https://www.stackage.org/lts-9)|2017-07-26| "    | 9.21 |2017-12-28| 22  |
 |[10](https://www.stackage.org/lts-10)|2017-12-19|8.2.2 | 10.10|2018-03-17| 13  |
-|[11](https://www.stackage.org/lts-11)|2018-03-12| "    |      |          |     |
-|[12](https://www.stackage.org/lts-12)|          |8.4.3 |      |          |     |
+|[11](https://www.stackage.org/lts-11)|2018-03-12| "    | 11.17?|2018-07-07|     |
+|[12](https://www.stackage.org/lts-12)|2018-07-09|8.4.3 |      |          |     |
