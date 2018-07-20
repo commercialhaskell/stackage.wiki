@@ -15,6 +15,7 @@
 |[12](https://www.stackage.org/lts-12)|2018-07-09||8.4.3 |      |          |     |
 
 Interval = time between major releases (months)
+
 Months = duration of major LTS release
 
 
