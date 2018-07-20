@@ -1,17 +1,21 @@
-| LTS |1st release| ghc  | Last | Date     |Months|
-|-----|-----------|------|------|----------|-----|
-|[0](https://www.stackage.org/lts-0)|2014-12-12|7.8.3 | 0.7  |2014-12-28| 0.5 |
-|[1](https://www.stackage.org/lts-1)|2015-01-11|7.8.4 | 1.15 |2015-03-29| 2.5 |
-|[2](https://www.stackage.org/lts-2)|2015-04-02| "    | 2.22 |2015-08-09| 4.2 |  
-|[3](https://www.stackage.org/lts-3)|2015-08-12|7.10.2| 3.22 |2016-01-10| 5.0 |
-|[4](https://www.stackage.org/lts-4)|2016-01-06|7.10.3| 4.2  |2016-01-18| 0.4 |
-|[5](https://www.stackage.org/lts-5)|2016-01-26| "    | 5.18 |2016-05-23| 3.9 |
-|[6](https://www.stackage.org/lts-6)|2016-05-25| "    | 6.35 |2017-06-05|12.4 |
-|[7](https://www.stackage.org/lts-7)|2016-09-14|8.0.1 | 7.24 |2017-05-28| 8.4 |
-|[8](https://www.stackage.org/lts-8)|2017-02-12|8.0.2 | 8.24 |2017-07-27| 5.4 |
-|[9](https://www.stackage.org/lts-9)|2017-07-26| "    | 9.21 |2017-12-28| 5.1 |
-|[10](https://www.stackage.org/lts-10)|2017-12-19|8.2.2 | 10.10|2018-03-17| 2.9 |
-|[11](https://www.stackage.org/lts-11)|2018-03-12| "    | 11.17?|2018-07-07| 3.8 |
-|[12](https://www.stackage.org/lts-12)|2018-07-09|8.4.3 |      |          |     |
+| LTS |1st release|interval| ghc  | Last | Date |Months|
+|-----|-----------|--------|------|------|------|------|
+|[0](https://www.stackage.org/lts-0)|2014-12-12|1.0|7.8.3 | 0.7  |2014-12-28| 0.5 |
+|[1](https://www.stackage.org/lts-1)|2015-01-11|2.7|7.8.4 | 1.15 |2015-03-29| 2.5 |
+|[2](https://www.stackage.org/lts-2)|2015-04-02|4.3| "    | 2.22 |2015-08-09| 4.2 |  
+|[3](https://www.stackage.org/lts-3)|2015-08-12|4.8|7.10.2| 3.22 |2016-01-10| 5.0 |
+|[4](https://www.stackage.org/lts-4)|2016-01-06|0.7|7.10.3| 4.2  |2016-01-18| 0.4 |
+|[5](https://www.stackage.org/lts-5)|2016-01-26|3.9| "    | 5.18 |2016-05-23| 3.9 |
+|[6](https://www.stackage.org/lts-6)|2016-05-25|3.7| "    | 6.35 |2017-06-05|12.4 |
+|[7](https://www.stackage.org/lts-7)|2016-09-14|5.0|8.0.1 | 7.24 |2017-05-28| 8.4 |
+|[8](https://www.stackage.org/lts-8)|2017-02-12|5.4|8.0.2 | 8.24 |2017-07-27| 5.4 |
+|[9](https://www.stackage.org/lts-9)|2017-07-26|4.8| "    | 9.21 |2017-12-28| 5.1 |
+|[10](https://www.stackage.org/lts-10)|2017-12-19|2.7|8.2.2 | 10.10|2018-03-17| 2.9 |
+|[11](https://www.stackage.org/lts-11)|2018-03-12|3.9| "    | 11.17?|2018-07-07| 3.8 |
+|[12](https://www.stackage.org/lts-12)|2018-07-09||8.4.3 |      |          |     |
+
+Interval = time between major releases (months)
+Months = duration of major LTS release
+
 
 ([Reference spreadsheet](https://docs.google.com/spreadsheets/d/1aAEt6y9wEZNn1Ks0tz3Q-ho_isiKP5qe1flEIn7MKNc))
