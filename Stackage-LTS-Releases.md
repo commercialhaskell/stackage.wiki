@@ -1,4 +1,4 @@
-| LTS |1st release|Interval| ghc  | Last release| Date |Months|
+| LTS |1st release|Interval| ghc  | Last\nrelease| Date |Months|
 |-----|-----------|--------|------|------|------|------|
 |[0](https://www.stackage.org/lts-0)|2014-12-12|1.0|7.8.3 | 0.7  |2014-12-28| 0.5 |
 |[1](https://www.stackage.org/lts-1)|2015-01-11|2.7|7.8.4 | 1.15 |2015-03-29| 2.5 |
