@@ -20,7 +20,8 @@
 
 Intvl = time between major LTS releases (months)
 
-Lag = time after GHC major release of major LTS release (months)
+Lag = time after GHC major release of major LTS release in months
+      () means time after minor release
 
 Latest (Date) = latest LTS minor release version (date)
 
