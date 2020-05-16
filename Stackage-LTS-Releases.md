@@ -1,4 +1,4 @@
-| LTS                                |1st release| Intvl | ghc  |ghc major |Lag|Latest| Date     | Age |
+| LTS                                |1st release| Intvl | ghc|ghc major |Lag|Latest| Date     | Age |
 |------------------------------------|-----------|-----|------|----------|---|------|----------|-----|
 |[0](https://www.stackage.org/lts-0)| 2014-12-12 | 1.0 |7.8.3 |2014-04-09|   | 0.7  |2014-12-28| 0.5 |
 |[1](https://www.stackage.org/lts-1)| 2015-01-11 | 2.7 |7.8.4 |          |   | 1.15 |2015-03-29| 2.5 |
@@ -13,7 +13,7 @@
 |[10](https://www.stackage.org/lts-10)|2017-12-19| 2.7 |8.2.2 |2017-07-22|4.9| 10.10|2018-03-17| 2.9 |
 |[11](https://www.stackage.org/lts-11)|2018-03-12| 3.9 | "    |          |   | 11.22|2018-08-18| 5.2 |
 |[12](https://www.stackage.org/lts-12)|2018-07-09| 5.5 |8.4.4 |2018-03-08|4.0| 12.26|2018-12-30| 5.7 |
-|[13](https://www.stackage.org/lts-13)|2018-12-23|     |8.6.3 |2018-09-21|3.1|      |          |     |
+|[13](https://www.stackage.org/lts-13)|2018-12-23| 7.4 |8.6.3 |2018-09-21|3.1| 13.30|2019-07-29| 7.2 |
 
 Intvl = time between major LTS releases (months)
 
