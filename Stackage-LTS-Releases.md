@@ -18,14 +18,14 @@
 |[1](https://www.stackage.org/lts-1)| 2015-01-11 | 2.7 |7.8.4 |          |   | 1.15 |2015-03-29| 2.5 |
 |[0](https://www.stackage.org/lts-0)| 2014-12-12 | 1.0 |7.8.3 |2014-04-09|   | 0.7  |2014-12-28| 0.5 |
 
-Interval = lifetime of LTS release in months
+Interval = time between major releases in months
 
 Lag = time after GHC major release of major LTS release in months:
       `()` means time after minor release
 
-Latest (Date) = latest LTS minor release version (date)
+Final (Date) = Final LTS minor release version (date)
 
-Age = duration of a major LTS release
+Age = duration of a major LTS release in months
 
 
 ([Reference spreadsheet](https://docs.google.com/spreadsheets/d/1aAEt6y9wEZNn1Ks0tz3Q-ho_isiKP5qe1flEIn7MKNc))
